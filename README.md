@@ -14,6 +14,6 @@
 - GitHub
 
 ## Baseline Assessment
-- Python: [Your actual level]
-- Logic: [Your actual level]
-- Data Literacy: [Your actual level]
+- Python: Beginner
+- Logic: Beginner
+- Data Literacy: Beginner
